@@ -6,14 +6,14 @@
 3. Any IDE/Text Editor
 
 # What to do
-## Runnig the application locally
+## Running the application locally
  To run the application locally, make sure you have all the requirements listed above. 
 Navigate to the application root folder from your terminal/ command line.
 
-run ./gradlew build
+run: `./gradlew build`
 
 When everything passes and the build is complete:
 
-run ./gradlew bootRun
+run: `./gradlew bootRun`
 
 
